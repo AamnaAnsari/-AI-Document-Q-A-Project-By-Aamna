@@ -1,0 +1,178 @@
+[
+  {
+    "id": 1,
+    "question": "What is the rank of the University of Michigan among Top U.S. Public Schools according to the 2025 U.S. News & World Report?",
+    "expected_answer": "The University of Michigan is ranked #3 among Top U.S. Public Schools.",
+    "expected_pages": [
+      5
+    ],
+    "unanswerable": false
+  },
+  {
+    "id": 2,
+    "question": "How many hands-on projects and capstones are included in the program?",
+    "expected_answer": "The program includes 12+ hands-on projects, including 3 capstones across various industries.",
+    "expected_pages": [
+      4
+    ],
+    "unanswerable": false
+  },
+  {
+    "id": 3,
+    "question": "What are the three steps in the application process?",
+    "expected_answer": "The three steps are: submit an application by providing essential details, secure your seat by completing the program fee payment, and start learning on the cohort start date.",
+    "expected_pages": [
+      15
+    ],
+    "unanswerable": false
+  },
+  {
+    "id": 4,
+    "question": "What tools and libraries are covered in the program's key features?",
+    "expected_answer": "The program provides exposure to 15+ tools and libraries like Python, TensorFlow, Numpy, ChatGPT, Claude, and Zapier.",
+    "expected_pages": [
+      4
+    ],
+    "unanswerable": false
+  },
+  {
+    "id": 5,
+    "question": "What are the eligibility criteria regarding age and education for enrollment?",
+    "expected_answer": "Candidates must be at least 18 years old and have a high school diploma, bachelor's degree, or equivalent, along with a basic understanding of programming concepts and mathematics.",
+    "expected_pages": [
+      15
+    ],
+    "unanswerable": false
+  },
+  {
+    "id": 6,
+    "question": "What specific sub-packages of the SciPy package are mentioned under program outcomes?",
+    "expected_answer": "The mentioned sub-packages are Integrate, Optimize, Statistics, IO, and Weave.",
+    "expected_pages": [
+      7
+    ],
+    "unanswerable": false
+  },
+  {
+    "id": 7,
+    "question": "What is the focus of the 'Analyzing Customer Orders Using Python' industry project?",
+    "expected_answer": "It involves analyzing customer orders with Python data structures to classify products, find buying patterns, and gain insights on popular items, top customers, and category trends.",
+    "expected_pages": [
+      12
+    ],
+    "unanswerable": false
+  },
+  {
+    "id": 8,
+    "question": "Which topics are covered under the 'Python Refresher with AI' course?",
+    "expected_answer": "Topics include Introduction to Python Programming, Python Data Types and Operators, Conditional Statements and Loops, Error and File Handling, and Python Functions.",
+    "expected_pages": [
+      16
+    ],
+    "unanswerable": false
+  },
+  {
+    "id": 9,
+    "question": "What concepts are explored in the 'Advanced Generative AI' elective course?",
+    "expected_answer": "It covers generative models like VAEs and GANs, large language models (LLMs), transformer architectures, attention mechanisms, LangChain workflow design, and advanced prompt engineering.",
+    "expected_pages": [
+      24
+    ],
+    "unanswerable": false
+  },
+  {
+    "id": 10,
+    "question": "What address is listed for Simplilearn Americas, Inc. in the United States?",
+    "expected_answer": "It is located at 5851 Legacy Circle, 6th Floor, Plano, TX 75024, United States.",
+    "expected_pages": [
+      26
+    ],
+    "unanswerable": false
+  },
+  {
+    "id": 11,
+    "question": "Are the instructors of the program direct employees of the University of Michigan?",
+    "expected_answer": "No, the instructors are not employees of the University of Michigan, although the curriculum is vetted and approved by Michigan Engineering Professional Education.",
+    "expected_pages": [
+      5
+    ],
+    "unanswerable": false
+  },
+  {
+    "id": 12,
+    "question": "What is the primary difference in focus between Machine Learning and Deep Learning Specialization courses as outlined in the curriculum?",
+    "expected_answer": "Machine Learning focuses on supervised learning, regression models, classification algorithms, unsupervised learning, and ensemble modeling, whereas Deep Learning Specialization highlights neural networks, forward and backward propagation, CNNs, RNNs, and autoencoders.",
+    "expected_pages": [
+      18,
+      19
+    ],
+    "unanswerable": false
+  },
+  {
+    "id": 13,
+    "question": "How do the Generative AI Literacy course and the Generative AI Essentials by IBM course differ in their focal points?",
+    "expected_answer": "Generative AI Literacy explores basic machine learning types, algorithms, chatbots, and image/video generation tools, while Generative AI Essentials by IBM covers the evolution and applications of GenAI across text, image, audio, video, code, and contrasting it with discriminative AI using models like GPT, DALL-E, and Hugging Face.",
+    "expected_pages": [
+      20,
+      21
+    ],
+    "unanswerable": false
+  },
+  {
+    "id": 14,
+    "question": "What is the contact phone number for Simplilearn Solutions Pvt Ltd in India?",
+    "expected_answer": "The call number is 1800-212-7688.",
+    "expected_pages": [
+      26
+    ],
+    "unanswerable": false
+  },
+  {
+    "id": 15,
+    "question": "Which skills are explicitly listed under the 'Skills Covered' section on page 11?",
+    "expected_answer": "Skills covered include Generative AI, Agentic AI, Prompt Engineering, Conversational AI, Large Language Models (LLMs), and Deep Learning, among others.",
+    "expected_pages": [
+      11
+    ],
+    "unanswerable": false
+  },
+  {
+    "id": 16,
+    "question": "What is the objective of the 'Crafting an AI-Powered HR Assistant: A Use Case for Nestle' project?",
+    "expected_answer": "It involves creating a chatbot that uses PDF data to respond to user queries by extracting text, converting it into vectors, retrieving relevant answers, and building an interface using Gradio.",
+    "expected_pages": [
+      13
+    ],
+    "unanswerable": false
+  },
+  {
+    "id": 17,
+    "question": "What specific platforms and pre-trained models are examined in the 'Foundation Models and Generative AI Platforms by IBM' course?",
+    "expected_answer": "It explores IBM Watson, Hugging Face, IBM Granite, GPT, FLAN, and Llama.",
+    "expected_pages": [
+      22
+    ],
+    "unanswerable": false
+  },
+  {
+    "id": 18,
+    "question": "What is the exact tuition cost for the Professional Certificate in AI and Machine Learning program?",
+    "expected_answer": "Not in document",
+    "expected_pages": [],
+    "unanswerable": true
+  },
+  {
+    "id": 19,
+    "question": "Who is the current CEO of Simplilearn?",
+    "expected_answer": "Not in document",
+    "expected_pages": [],
+    "unanswerable": true
+  },
+  {
+    "id": 20,
+    "question": "How many total hours of live lectures are required to complete the program?",
+    "expected_answer": "Not in document",
+    "expected_pages": [],
+    "unanswerable": true
+  }
+]
